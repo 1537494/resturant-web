@@ -1,60 +1,34 @@
-
-import { useState } from 'react';
-
 function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
 
-  function closeMenu() {
-    setMenuOpen(false);
-  }
 
-  return (
+  return(
+
     <header className="header">
-      <div className="nav-wrap">
+  <div className="nav-wrap">
 
-        {/* Logo */}
-        <a href="/" className="brand" onClick={closeMenu}>
-          <span className="brand-mark">H</span>
+    <a href="/" className="brand">
+      <span className="brand-mark">H</span>
+      <span>
+        HARVEST <i>TABLE</i>
+      </span>
+    </a>
 
-          <span>
-            HARVEST <i>TABLE</i>
-          </span>
-        </a>
+    <nav className="nav-links">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/menu">Menu</a>
+      <a href="/gallery">Gallery</a>
+      <a href="/contact">Contact</a>
+      <a href="/contact" className="nav-book">
+        Book a Table <span>↗</span>
+      </a>
+    </nav>
 
-        {/* Mobile Menu Button */}
-        <button
-          className="menu-toggle"
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle navigation"
-        >
-          {menuOpen ? '✕' : '☰'}
-        </button>
+  </div>
+</header>
 
-        {/* Navigation Links */}
-        <nav className={menuOpen ? 'nav-links open' : 'nav-links'}>
-
-          <a href="/" onClick={closeMenu}>Home</a>
-
-          <a href="/about" onClick={closeMenu}>About</a>
-
-          <a href="/menu" onClick={closeMenu}>Menu</a>
-
-          <a href="/gallery" onClick={closeMenu}>Gallery</a>
-
-          <a href="/contact" onClick={closeMenu}>Contact</a>
-
-          <a
-            href="/contact"
-            className="nav-book"
-            onClick={closeMenu}
-          >
-            Book a Table <span>↗</span>
-          </a>
-
-        </nav>
-      </div>
-    </header>
-  );
+  )
 }
+
 
 export default Navbar;

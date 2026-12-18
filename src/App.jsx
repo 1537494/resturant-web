@@ -9,6 +9,8 @@ import Home from './Pages/Home';
 import About from './Pages/About';
 import Contact from './Pages/Contact';
 import Menu from './Pages/Menu';
+import Gallery from './Pages/Gallery';
+
 
 function App() {
   return (
@@ -20,6 +22,7 @@ function App() {
         <Route path="/About" element={<About />} />
         <Route path="/Contact" element={<Contact />} />
         <Route path="/Menu" element={<Menu />} />
+        <Route path="/Gallery" element={<Gallery />} />
       </Routes>
 
       <Footer />
